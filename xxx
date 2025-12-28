@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>الأمير سبورت - بث المباريات</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    *{box-sizing:border-box;margin:0;padding:0;font-family:"Tahoma","Arial",sans-serif}
+    body{
+      min-height:100vh;
+      background:radial-gradient(circle at top,#1b1035,#05020c);
+      color:#fff;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:20px;
+    }
+    .wrapper{
+      max-width:600px;
+      width:100%;
+      text-align:center;
+    }
+    .logo{
+      font-size:32px;
+      margin-bottom:8px;
+      font-weight:bold;
+      letter-spacing:1px;
+    }
+    .subtitle{
+      font-size:14px;
+      color:#c9c9d9;
+      margin-bottom:24px;
+    }
+    .cards{
+      display:grid;
+      grid-template-columns:1fr;
+      gap:18px;
+    }
+    @media (min-width:600px){
+      .cards{grid-template-columns:1fr 1fr;}
+    }
+    .card{
+      background:linear-gradient(135deg,#24144a,#3b1f7a);
+      border-radius:16px;
+      padding:18px 14px;
+      box-shadow:0 10px 25px rgba(0,0,0,.4);
+      transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+      cursor:pointer;
+      border:1px solid rgba(255,255,255,.07);
+    }
+    .card:hover{
+      transform:translateY(-4px);
+      box-shadow:0 16px 35px rgba(0,0,0,.6);
+      background:linear-gradient(135deg,#3c1f7f,#6a34d3);
+    }
+    .server-name{
+      font-size:18px;
+      margin-bottom:6px;
+      font-weight:bold;
+    }
+    .server-label{
+      font-size:12px;
+      color:#e0e0ff;
+      margin-bottom:8px;
+    }
+    .btn{
+      margin-top:8px;
+      display:inline-block;
+      padding:8px 14px;
+      border-radius:999px;
+      background:#ffb300;
+      color:#1b1035;
+      font-size:13px;
+      font-weight:bold;
+      text-decoration:none;
+      transition:background .18s ease,transform .18s ease;
+    }
+    .card:hover .btn{
+      background:#ffd54f;
+      transform:translateY(-1px);
+    }
+    .footer{
+      margin-top:22px;
+      font-size:11px;
+      color:#a7a7ba;
+    }
+    a.card-link{color:inherit;text-decoration:none;}
+  </style>
+</head>
+<body>
+  <div class="wrapper">
+    <div class="logo">الأمير سبورت</div>
+    <div class="subtitle">اختر أحد السيرفرات لمشاهدة مباريات اليوم مباشرة</div>
+
+    <div class="cards">
+      <!-- السيرفر الأول -->
+      <a class="card-link" href="https://w3.siiir.tv" target="_blank" rel="noopener">
+        <div class="card">
+          <div class="server-name">السيرفر الأول</div>
+          <div class="server-label">Sir TV - بث مباشر للمباريات</div>
+          <span class="btn">دخول إلى السيرفر الأول</span>
+        </div>
+      </a>
+
+      <!-- السيرفر الثاني -->
+      <a class="card-link" href="https://share.google/pOI8nKmXfeLdXkXJr" target="_blank" rel="noopener">
+        <div class="card">
+          <div class="server-name">السيرفر الثاني</div>
+          <div class="server-label">MEGA 4K - بث مباشر مباريات اليوم</div>
+          <span class="btn">دخول إلى السيرفر الثاني</span>
+        </div>
+      </a>
+
+      <!-- السيرفر الثالث -->
+      <a class="card-link" href="https://share.google/FRE8uW275bJp59Ut5" target="_blank" rel="noopener">
+        <div class="card">
+          <div class="server-name">السيرفر الثالث</div>
+          <div class="server-label">Yalla Shoot - مباريات اليوم بث مباشر</div>
+          <span class="btn">دخول إلى السيرفر الثالث</span>
+        </div>
+      </a>
+    </div>
+
+    <div class="footer">
+      جميع الروابط خارجية وتعمل كسيرفرات بديلة لمشاهدة المباريات المباشرة.
+    </div>
+  </div>
+</body>
+</html>
